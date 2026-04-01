@@ -5,7 +5,7 @@ Users can search for movies, view posters, ratings, release year, and descriptio
 
 
 
-![movie_search ui]()
+![movie_search ui] (<img width="1916" height="930" alt="Image" src="https://github.com/user-attachments/assets/03817716-2ff8-44f4-9b6e-6aa49f4e4fe4" />)
 
 
 ## 📌 Features
