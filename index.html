@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pelix App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="background-blur"></div>
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar glass">
+    
+    <h2 class="logo">🎬 MovieSearch</h2>
+    <button class="side-btn" onclick="selectMenu('home')">🏠 Home</button>
+<button class="side-btn" onclick="selectMenu('movies')">🎞 Movies</button>
+<button class="side-btn" onclick="selectMenu('series')">📺 Series</button>
+<button class="side-btn" onclick="selectMenu('favorites')">⭐ Favorites</button>
+  </aside>
+  <div class="overlay" onclick="closeSidebar()"></div>
+
+  <!-- Main Content -->
+  <main class="content">
+
+    <!-- Top Bar -->
+    <div class="top-bar glass">
+      <button class="hamburger" onclick="toggleSidebar()">☰</button>
+      
+      <div class="search-box">
+  <input type="text" id="searchInput" placeholder="Search movies...">
+  <button id="searchBtn" class="search-btn">🔍</button>
+</div>
+      <img src="https://img.freepik.com/premium-vector/free-vector-user-icon-simple-line_901408-588.jpg?w=2000" id="userIcon" class="user-icon" onclick="openLogin()">
+      <span id="usernameDisplay"></span>
+      
+      <button id="logoutBtn" onclick="logoutUser()" class="logout-btn">Logout</button>
+    </div>
+
+    <!-- Pages -->
+    <section id="homePage" class="page active"></section>
+    <section id="moviesPage" class="page"></section>
+    <section id="seriesPage" class="page"></section>
+    <section id="favoritesPage" class="page"></section>
+
+  </main>
+</div>
+
+<!-- Login Modal -->
+<div class="login-modal" id="loginModal">
+  <div class="login-box glass">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter username">
+    <button onclick="loginUser()">Login</button>
+    <button class="close-btn" onclick="closeLogin()">Close</button>
+  </div>
+</div>
+
+<script src="auth.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
