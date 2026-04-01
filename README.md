@@ -1,7 +1,7 @@
 # 🎬 Movie Search Website
 
 A simple and responsive **Movie Search Web Application** built using **HTML, CSS, and JavaScript**, powered by the **TMDB API**.  
-Users can search for movies, view posters, ratings, release year, and descriptions in a clean UI.
+Users can search for movies, view posters, ratings in a clean UI.
 
 
 
@@ -13,13 +13,13 @@ Users can search for movies, view posters, ratings, release year, and descriptio
 ### 🔍 Movie Search
 - Search for any movie instantly  
 - Fetches results from TMDB API  
-- Displays posters, overviews, ratings, and release dates  
+- Displays posters, ratings 
 
 ### 🎞️ Categories
 - Home  
 - Movies  
 - Series  
-- Favorites (optional)
+- Favorites 
 
 ### 🖼️ Responsive UI
 - Mobile-friendly  
@@ -38,7 +38,11 @@ Users can search for movies, view posters, ratings, release year, and descriptio
 | **TMDB API** | Fetching movie data |
 
 
-### Live Demo
+
+
+## 🚀Live Demo
+[click here to view the website]
+(https://akhila-kurapati.github.io/movie_search_website/)
 
 
 
